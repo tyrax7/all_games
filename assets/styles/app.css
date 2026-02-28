@@ -1,3 +1,5 @@
-body {
-    background-color: skyblue;
+@import "tailwindcss";
+
+@theme {
+  --color-blue-500: #01a9f0;
 }
